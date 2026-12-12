@@ -1,0 +1,19 @@
+{
+  "name": "DulceFit — Macros y Composición",
+  "short_name": "DulceFit",
+  "description": "Control privado de macros, balance calórico semanal y composición corporal.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#111318",
+  "background_color": "#111318",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

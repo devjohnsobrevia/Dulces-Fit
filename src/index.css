@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: var(--df-primary);
+  --color-on-primary: var(--df-on-primary);
+  --color-primary-container: var(--df-primary-container);
+  --color-on-primary-container: var(--df-on-primary-container);
+  --color-secondary: var(--df-secondary);
+  --color-on-secondary: var(--df-on-secondary);
+  --color-secondary-container: var(--df-secondary-container);
+  --color-tertiary: var(--df-tertiary);
+  --color-on-tertiary: var(--df-on-tertiary);
+  --color-error: var(--df-error);
+  --color-on-error: var(--df-on-error);
+  --color-error-container: var(--df-error-container);
+  --color-on-error-container: var(--df-on-error-container);
+
+  --color-surface: var(--df-surface);
+  --color-surface-lowest: var(--df-surface-lowest);
+  --color-surface-container-low: var(--df-surface-container-low);
+  --color-surface-container: var(--df-surface-container);
+  --color-surface-container-high: var(--df-surface-container-high);
+  --color-surface-container-highest: var(--df-surface-container-highest);
+  --color-on-surface: var(--df-on-surface);
+  --color-on-surface-variant: var(--df-on-surface-variant);
+  --color-outline: var(--df-outline);
+  --color-outline-variant: var(--df-outline-variant);
+
+  --font-headline: "Wix Madefor Display", ui-sans-serif, system-ui, sans-serif;
+  --font-title: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --df-primary: #f9ffe1;
+  --df-on-primary: #253500;
+  --df-primary-container: #b8f227;
+  --df-on-primary-container: #253500;
+  --df-secondary: #7bd0ff;
+  --df-on-secondary: #00354a;
+  --df-secondary-container: #00a6e0;
+  --df-tertiary: #ffb783;
+  --df-on-tertiary: #4f2500;
+  --df-error: #ffb3ad;
+  --df-on-error: #68000a;
+  --df-error-container: #930013;
+  --df-on-error-container: #ffdad7;
+
+  --df-surface: #111318;
+  --df-surface-lowest: #0c0e13;
+  --df-surface-container-low: #1a1c21;
+  --df-surface-container: #1e2025;
+  --df-surface-container-high: #282a2f;
+  --df-surface-container-highest: #33353a;
+  --df-on-surface: #e2e2e9;
+  --df-on-surface-variant: #c3caae;
+  --df-outline: #8d947a;
+  --df-outline-variant: #434934;
+  color-scheme: dark;
+}
+
+html.light {
+  --df-primary: #3b5300;
+  --df-on-primary: #ffffff;
+  --df-primary-container: #a3df14;
+  --df-on-primary-container: #1a2600;
+  --df-secondary: #0284c7;
+  --df-on-secondary: #ffffff;
+  --df-secondary-container: #0ea5e9;
+  --df-tertiary: #d97706;
+  --df-on-tertiary: #ffffff;
+  --df-error: #dc2626;
+  --df-on-error: #ffffff;
+  --df-error-container: #fee2e2;
+  --df-on-error-container: #7f1d1d;
+
+  --df-surface: #f4f5f7;
+  --df-surface-lowest: #ffffff;
+  --df-surface-container-low: #ffffff;
+  --df-surface-container: #eceff3;
+  --df-surface-container-high: #e2e6ec;
+  --df-surface-container-highest: #d5dbe3;
+  --df-on-surface: #111318;
+  --df-on-surface-variant: #4b5244;
+  --df-outline: #6c7362;
+  --df-outline-variant: #d0d6c8;
+  color-scheme: light;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--df-surface);
+  color: var(--df-on-surface);
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  overscroll-behavior-y: contain;
+  -webkit-font-smoothing: antialiased;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 500, "GRAD" 0, "opsz" 24;
+  line-height: 1;
+  user-select: none;
+}
+
+.ms-fill {
+  font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24;
+}
+
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
